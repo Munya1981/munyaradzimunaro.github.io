@@ -1,209 +1,110 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Iveco Motors - Global</title>
+<title>IVECO MOTORS - Global - Pay With Pi</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body{font-family:Arial;text-align:center;padding:0;margin:0;background:#f2f2f2;color:#111}
-header{background:#0a2a5e;color:white;padding:25px 15px}
-header h1{margin:0;font-size:32px;letter-spacing:2px}
-header p{margin:5px 0}
-.hero{position:relative}
-.hero img{width:100%;height:260px;object-fit:cover;display:block}
-.hero-text{position:absolute;bottom:15px;left:0;right:0;background:rgba(0,0,0,0.65);color:white;padding:12px;font-weight:bold;font-size:20px}
-.hero-text span{color:#ffc400}
-a.btn{display:inline-block;padding:14px 18px;margin:6px;font-size:15px;border-radius:10px;background:#ff7a00;color:white;text-decoration:none;font-weight:bold}
-a.btn-blue{background:#0a2a5e}
-a.btn-green{background:#008000}
-a.btn-yellow{background:#ffc400;color:#111}
-.card{background:white;padding:18px;border-radius:15px;margin:15px auto;max-width:560px;text-align:left;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+body{font-family:Arial;text-align:center;padding:0;margin:0;background:#eef1f3}
+.hero{background:#0a2540;color:white;padding:25px 15px 30px}
+.hero img{width:100%;max-width:600px;border-radius:15px;height:220px;object-fit:cover}
+.hero h1{font-size:32px;margin:10px 0 5px}
+a.btn{display:inline-block;padding:14px 18px;margin:5px;font-size:15px;border-radius:10px;background:#ff7a00;color:white;text-decoration:none;font-weight:bold}
+a.btn-blue{background:#0a2540}
+a.btn-green{background:#00a651}
+a.btn-white{background:white;color:#0a2540}
+a.btn-pi{background:#6a1b9a}
+.card{background:white;padding:18px;border-radius:15px;margin:15px auto;max-width:560px;text-align:left}
 .product{border:1px solid #eee;padding:12px;border-radius:12px;margin:12px 0;text-align:center}
 .product img{width:100%;height:180px;object-fit:cover;border-radius:10px}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box;font-size:15px}
-.success{display:none;background:#e8ffe8;border:2px solid green;padding:15px;border-radius:10px;margin:15px auto;max-width:560px;text-align:center;font-weight:bold}
-.success:target{display:block}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
 html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
 
-<header>
+<div class="hero" id="home">
+<img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800" alt="Iveco Buses">
 <h1>IVECO MOTORS</h1>
-<p>Global Online Platform - Buses • Lorries • Parts</p>
-<p>Buyers & Sellers Connect Here - In-App Only</p>
-</header>
-
-<div class="hero">
-<img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=900" alt="Iveco Bus">
-<div class="hero-text">IVECO <span>MOTORS</span> - BUSES • LORRIES • PARTS - WORLDWIDE</div>
-</div>
-
-<!-- HOME -->
-<div class="card" id="home">
-<h2>Welcome to Iveco Motors</h2>
-<p>Your global Iveco marketplace. Browse buses, lorries and genuine parts. Buy and sell directly in the app - no WhatsApp, no outside apps. The system connects you.</p>
-<a class="btn" href="#buy">BUY NOW</a>
-<a class="btn btn-blue" href="#sell">SELL NOW</a>
-<a class="btn btn-yellow" href="#messages">MY MESSAGES</a>
+<p><b>Global Marketplace - Pay With Pi Only</b></p>
+<p>Buses, Lorries & Parts - Buyers & Sellers link here in the app. No WhatsApp. Worldwide.</p>
 <br>
-<a class="btn" href="#buses">Buses</a>
-<a class="btn" href="#lorries">Lorries</a>
-<a class="btn" href="#parts">Parts</a>
+<a class="btn" href="#buy">BUY NOW - PAY WITH Pi</a>
+<a class="btn btn-white" href="#sell">SELL NOW</a>
+<a class="btn btn-green" href="#inbox">INBOX / MESSAGES</a>
+<br><br>
+<a class="btn btn-blue" href="#buses">🚌 Buses</a>
+<a class="btn btn-blue" href="#lorries">🚛 Lorries</a>
+<a class="btn btn-blue" href="#parts">⚙️ Parts</a>
 </div>
 
-<!-- BUSES -->
 <div class="card" id="buses">
-<h2>🚌 Buses</h2>
-<p>Iveco buses for city, school, tourism and long distance - worldwide delivery.</p>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600">
-<h3>Iveco Daily Minibus</h3><p>20 Seater • Diesel • $45,000</p>
-<a class="btn" href="#buy">Buy This Bus</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
+<h2>🚌 Buses - Pay With Pi Only</h2>
+<div class="product"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600"><h3>Iveco Daily Minibus</h3><p>20 Seater<br><b>38,500 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600"><h3>Iveco Crossway Bus</h3><p>50 Seater<br><b>89,000 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=600"><h3>Iveco Magelys Coach</h3><p>Luxury Coach<br><b>145,000 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
-<div class="product">
-<img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600">
-<h3>Iveco Crossway Coach</h3><p>50 Seater • Tourism • $85,000</p>
-<a class="btn" href="#buy">Buy This Bus</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
-</div>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=600">
-<h3>Iveco Urban City Bus</h3><p>City Transport • Low Floor • $95,000</p>
-<a class="btn" href="#buy">Buy This Bus</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
-</div>
-<a class="btn btn-yellow" href="#home">Back To Home</a>
-</div>
-
-<!-- LORRIES -->
 <div class="card" id="lorries">
-<h2>🚛 Lorries / Trucks</h2>
-<p>Iveco lorries for cargo, construction and long haul - worldwide.</p>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600">
-<h3>Iveco S-Way Lorry</h3><p>Long Haul • 460HP • $110,000</p>
-<a class="btn" href="#buy">Buy This Lorry</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
+<h2>🚛 Lorries - Pay With Pi Only</h2>
+<div class="product"><img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600"><h3>Iveco Daily Lorry 3.5T</h3><p><b>29,900 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1586191582056-b7f0a5a0a0a0?w=600"><h3>Iveco Eurocargo 12T</h3><p><b>58,500 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600"><h3>Iveco S-Way 460</h3><p><b>98,000 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
-<div class="product">
-<img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600">
-<h3>Iveco Eurocargo</h3><p>Medium Truck • 18 Ton • $68,000</p>
-<a class="btn" href="#buy">Buy This Lorry</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
-</div>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1586191582056-b7f0a5a3a3a0?w=600">
-<h3>Iveco Trakker Tipper</h3><p>Construction • 6x4 • $92,000</p>
-<a class="btn" href="#buy">Buy This Lorry</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
-</div>
-<a class="btn btn-yellow" href="#home">Back To Home</a>
-</div>
-
-<!-- PARTS -->
 <div class="card" id="parts">
-<h2>⚙️ Iveco Parts</h2>
-<p>Genuine Iveco parts - shipped globally.</p>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600">
-<h3>Iveco Engine - Cursor 13</h3><p>Genuine • New • $12,500</p>
-<a class="btn" href="#buy">Buy This Part</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
+<h2>⚙️ Parts - Pay With Pi Only</h2>
+<div class="product"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600"><h3>Iveco Engine Oil Filter</h3><p><b>45 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600"><h3>Iveco Brake Pads Set</h3><p><b>120 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=600"><h3>Iveco Turbo Charger</h3><p><b>890 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
-<div class="product">
-<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600">
-<h3>Iveco Brake Kit - Front</h3><p>For Daily / Eurocargo • $480</p>
-<a class="btn" href="#buy">Buy This Part</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
-</div>
-
-<div class="product">
-<img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600">
-<h3>Iveco Gearbox</h3><p>12 Speed • Refurbished • $4,900</p>
-<a class="btn" href="#buy">Buy This Part</a>
-<a class="btn btn-blue" href="#messages">Message Seller In-App</a>
-</div>
-<a class="btn btn-yellow" href="#home">Back To Home</a>
-</div>
-
-<!-- BUY / ORDER - IN APP SYSTEM -->
 <div class="card" id="buy">
-<h2>🛒 Buy In-App - System Order</h2>
-<p>No WhatsApp. Fill this form - the system sends your order to the seller. Seller replies in <b>My Messages</b> below.</p>
-<form action="#order-success">
-<select><option>What do you want to buy?</option><option>Iveco Bus</option><option>Iveco Lorry</option><option>Iveco Part</option></select>
-<input placeholder="Your Full Name" required>
-<input placeholder="Your Country / City" required>
-<input placeholder="Your Email" required>
-<textarea placeholder="Which vehicle/part? E.g. Iveco Daily Minibus - 20 Seater"></textarea>
-<input type="submit" value="PLACE ORDER IN-APP" style="background:#ff7a00;color:white;border:none;padding:15px;border-radius:10px;font-weight:bold;cursor:pointer">
-</form>
-<a class="btn btn-blue" href="#messages">Go To Messages</a>
+<h2>🛒 Buy In-App - Pay With Pi</h2>
+<p>System links you to seller. No WhatsApp. No USD. Pi only.</p>
+<input placeholder="Your Full Name">
+<input placeholder="Your Country / City">
+<select><option>Choose Category</option><option>Buses</option><option>Lorries</option><option>Parts</option></select>
+<input placeholder="What do you want to buy? e.g. Iveco Crossway">
+<input placeholder="Your Offer in Pi - e.g. 89000 Pi">
+<a class="btn btn-pi" href="#order-done">Place Order - Pay With Pi</a>
 </div>
 
-<div class="success" id="order-success">
-✅ ORDER SENT! <br>Your order is in the system. The seller will message you in My Messages. No WhatsApp needed.
-<br><a class="btn" href="#messages">View My Messages</a>
-<a class="btn btn-yellow" href="#home">Back To Home</a>
-</div>
+<div class="card" id="order-done"><h2>✅ Order Received!</h2><p>Order sent to seller in Iveco Motors system. Seller will reply in your Inbox. Payment: <b>Pi only</b>.</p><a class="btn" href="#inbox">Go To Inbox</a></div>
 
-<!-- SELL -->
 <div class="card" id="sell">
-<h2>💰 Sell On Iveco Motors - In-App</h2>
-<p>List your Iveco bus, lorry or part. Buyers will message you in-app.</p>
-<form action="#sell-success">
-<select><option>Category</option><option>Buses</option><option>Lorries</option><option>Parts</option></select>
-<input placeholder="Vehicle / Part Name - e.g. Iveco S-Way" required>
-<input placeholder="Price in USD" required>
-<input placeholder="Year / Condition" required>
-<input placeholder="Your Name" required>
-<input placeholder="Your Country" required>
-<textarea placeholder="Describe your Iveco - mileage, condition, location"></textarea>
-<input type="submit" value="LIST MY IVECO FOR SALE" style="background:#0a2a5e;color:white;border:none;padding:15px;border-radius:10px;font-weight:bold;cursor:pointer">
-</form>
+<h2>💰 Sell In-App - Get Paid In Pi</h2>
+<p>List your Iveco. Buyers pay you in Pi. Buyers message you here.</p>
+<input placeholder="Your Full Name">
+<input placeholder="Your Country">
+<select><option>What are you selling?</option><option>Bus</option><option>Lorry</option><option>Part</option></select>
+<input placeholder="Vehicle / Part Name">
+<input placeholder="Price in Pi - e.g. 38500 Pi">
+<textarea placeholder="Describe your bus / lorry / part..."></textarea>
+<a class="btn" href="#sell-done">List My Iveco - Pi Only</a>
 </div>
 
-<div class="success" id="sell-success">
-✅ LISTED! <br>Your Iveco is now listed on Iveco Motors Global. Buyers will contact you in My Messages.
-<br><a class="btn" href="#home">Back To Home</a>
+<div class="card" id="sell-done"><h2>✅ Listed!</h2><p>Your Iveco is now listed on Iveco Motors Global. Price in Pi. Buyers will message you in Inbox.</p><a class="btn" href="#inbox">Go To Inbox</a></div>
+
+<div class="card" id="message">
+<h2>💬 Message Seller - In-App</h2>
+<input placeholder="Your Name">
+<textarea placeholder="Type message to seller..."></textarea>
+<a class="btn btn-green" href="#inbox">Send Message In-App</a>
 </div>
 
-<!-- MESSAGES - IN APP LINKING -->
-<div class="card" id="messages">
-<h2>💬 My Messages - Buyer & Seller Link Here</h2>
-<p>This is where buyers and sellers talk - inside the app. No WhatsApp.</p>
-<div style="background:#f2f2f2;padding:12px;border-radius:10px;margin:10px 0">
-<b>Seller - Iveco Motors Global:</b><br>Hi, your Iveco Daily is available. Do you want delivery to your country?
-<br><a class="btn btn-blue" href="#reply">Reply</a>
-</div>
-<div style="background:#e8f0ff;padding:12px;border-radius:10px;margin:10px 0">
-<b>Buyer - John:</b><br>Yes, I want the Crossway Coach. What is total price with shipping?
-<br><a class="btn btn-blue" href="#reply">Reply</a>
-</div>
-<div id="reply">
-<textarea placeholder="Type your message to buyer / seller here..."></textarea>
-<a class="btn btn-green" href="#message-sent">Send Message In-App</a>
-</div>
+<div class="card" id="inbox">
+<h2>📩 Inbox - Buyer & Seller Chat</h2>
+<p><b>Seller:</b> Hello, yes the Iveco Daily is available. Price is 38,500 Pi.</p>
+<p><b>You:</b> I will pay with Pi. What is your Pi wallet?</p>
+<textarea placeholder="Reply here..."></textarea>
+<a class="btn btn-green" href="#inbox">Send Reply</a>
+<a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
-<div class="success" id="message-sent">
-✅ MESSAGE SENT IN-APP! <br>Buyer / Seller will see it in My Messages.
-<br><a class="btn" href="#home">Back To Home</a>
-</div>
-
-<div class="card">
-<p style="text-align:center">© Iveco Motors - Global Platform • Buses • Lorries • Parts • Worldwide</p>
-<a class="btn" href="#home">Back To Top</a>
-</div>
+<div class="card" style="text-align:center"><p><b>IVECO MOTORS - Global - Pay With Pi Only</b><br>Buses | Lorries | Parts<br>No USD | No WhatsApp</p><a class="btn" href="#home">Back To Top</a></div>
 
 </body>
 </html>
