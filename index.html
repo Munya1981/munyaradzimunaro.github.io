@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>IVECO MOTORS - Global - Pay With Pi</title>
+<title>IVECO MOTORS - Global - Pi Escrow</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body{font-family:Arial;text-align:center;padding:0;margin:0;background:#eef1f3}
@@ -13,11 +13,14 @@ a.btn-blue{background:#0a2540}
 a.btn-green{background:#00a651}
 a.btn-white{background:white;color:#0a2540}
 a.btn-pi{background:#6a1b9a}
+a.btn-red{background:#d32f2f}
 .card{background:white;padding:18px;border-radius:15px;margin:15px auto;max-width:560px;text-align:left}
 .product{border:1px solid #eee;padding:12px;border-radius:12px;margin:12px 0;text-align:center}
 .product img{width:100%;height:180px;object-fit:cover;border-radius:10px}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
 html{scroll-behavior:smooth}
+.escrow-box{background:#f3e8ff;border:2px solid #6a1b9a;padding:15px;border-radius:12px;margin:10px 0}
+.step{background:#eef1f3;padding:10px;border-radius:10px;margin:8px 0}
 </style>
 </head>
 <body>
@@ -25,11 +28,12 @@ html{scroll-behavior:smooth}
 <div class="hero" id="home">
 <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800" alt="Iveco Buses">
 <h1>IVECO MOTORS</h1>
-<p><b>Global Marketplace - Pay With Pi Only</b></p>
+<p><b>Global Marketplace - Pay With Pi Only - Protected By Escrow</b></p>
 <p>Buses, Lorries & Parts - Buyers & Sellers link here in the app. No WhatsApp. Worldwide.</p>
 <br>
 <a class="btn" href="#buy">BUY NOW - PAY WITH Pi</a>
 <a class="btn btn-white" href="#sell">SELL NOW</a>
+<a class="btn btn-pi" href="#escrow">🔒 ESCROW PROTECTION</a>
 <a class="btn btn-green" href="#inbox">INBOX / MESSAGES</a>
 <br><br>
 <a class="btn btn-blue" href="#buses">🚌 Buses</a>
@@ -37,74 +41,148 @@ html{scroll-behavior:smooth}
 <a class="btn btn-blue" href="#parts">⚙️ Parts</a>
 </div>
 
+<!-- ESCROW EXPLAINED - HOME -->
+<div class="card" id="escrow">
+<h2>🔒 Escrow - Safe Pi Payment</h2>
+<p><b>Buyer is safe. Seller is safe. Escrow holds the Pi.</b></p>
+<div class="step"><b>1. Buyer Pays Pi to Escrow</b><br>Buyer sends Pi to Iveco Escrow, NOT to seller directly.</div>
+<div class="step"><b>2. Escrow Holds Pi</b><br>Escrow locks the Pi. Seller sees: "Pi Secured".</div>
+<div class="step"><b>3. Seller Delivers</b><br>Seller delivers bus / lorry / part.</div>
+<div class="step"><b>4. Buyer Confirms Delivery</b><br>Buyer taps "I Received It".</div>
+<div class="step"><b>5. Escrow Releases Pi to Seller</b><br>Escrow sends Pi to seller. Deal done.</div>
+<p>❌ If no delivery? Buyer taps <b>Dispute</b> - Escrow keeps Pi, no loss.</p>
+<a class="btn btn-pi" href="#escrow-pay">Pay To Escrow</a>
+<a class="btn btn-green" href="#escrow-confirm">Confirm Delivery</a>
+<a class="btn btn-red" href="#escrow-dispute">Open Dispute</a>
+</div>
+
 <div class="card" id="buses">
-<h2>🚌 Buses - Pay With Pi Only</h2>
-<div class="product"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600"><h3>Iveco Daily Minibus</h3><p>20 Seater<br><b>38,500 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
-<div class="product"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600"><h3>Iveco Crossway Bus</h3><p>50 Seater<br><b>89,000 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
-<div class="product"><img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=600"><h3>Iveco Magelys Coach</h3><p>Luxury Coach<br><b>145,000 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<h2>🚌 Buses - Pay With Pi Only - Escrow Protected</h2>
+<div class="product"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600"><h3>Iveco Daily Minibus</h3><p>20 Seater<br><b>38,500 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600"><h3>Iveco Crossway Bus</h3><p>50 Seater<br><b>89,000 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=600"><h3>Iveco Magelys Coach</h3><p>Luxury Coach<br><b>145,000 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
 <a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
 <div class="card" id="lorries">
-<h2>🚛 Lorries - Pay With Pi Only</h2>
-<div class="product"><img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600"><h3>Iveco Daily Lorry 3.5T</h3><p><b>29,900 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
-<div class="product"><img src="https://images.unsplash.com/photo-1586191582056-b7f0a5a0a0a0?w=600"><h3>Iveco Eurocargo 12T</h3><p><b>58,500 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
-<div class="product"><img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600"><h3>Iveco S-Way 460</h3><p><b>98,000 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<h2>🚛 Lorries - Pay With Pi Only - Escrow Protected</h2>
+<div class="product"><img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600"><h3>Iveco Daily Lorry 3.5T</h3><p><b>29,900 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1586191582056-b7f0a5a0a0a0?w=600"><h3>Iveco Eurocargo 12T</h3><p><b>58,500 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600"><h3>Iveco S-Way 460</h3><p><b>98,000 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
 <a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
 <div class="card" id="parts">
-<h2>⚙️ Parts - Pay With Pi Only</h2>
-<div class="product"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600"><h3>Iveco Engine Oil Filter</h3><p><b>45 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
-<div class="product"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600"><h3>Iveco Brake Pads Set</h3><p><b>120 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
-<div class="product"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=600"><h3>Iveco Turbo Charger</h3><p><b>890 Pi</b></p><a class="btn btn-pi" href="#buy">Buy With Pi</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<h2>⚙️ Parts - Pay With Pi Only - Escrow Protected</h2>
+<div class="product"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600"><h3>Iveco Engine Oil Filter</h3><p><b>45 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600"><h3>Iveco Brake Pads Set</h3><p><b>120 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=600"><h3>Iveco Turbo Charger</h3><p><b>890 Pi</b> - 🔒 Escrow Protected</p><a class="btn btn-pi" href="#buy">Buy With Pi - Escrow</a> <a class="btn btn-green" href="#message">Message Seller</a></div>
 <a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
+<!-- BUY WITH ESCROW -->
 <div class="card" id="buy">
-<h2>🛒 Buy In-App - Pay With Pi</h2>
-<p>System links you to seller. No WhatsApp. No USD. Pi only.</p>
+<h2>🛒 Buy In-App - Pi To Escrow</h2>
+<p>Your Pi goes to <b>Escrow first</b>. Seller only gets Pi after you confirm delivery.</p>
 <input placeholder="Your Full Name">
 <input placeholder="Your Country / City">
 <select><option>Choose Category</option><option>Buses</option><option>Lorries</option><option>Parts</option></select>
 <input placeholder="What do you want to buy? e.g. Iveco Crossway">
-<input placeholder="Your Offer in Pi - e.g. 89000 Pi">
-<a class="btn btn-pi" href="#order-done">Place Order - Pay With Pi</a>
+<input placeholder="Amount in Pi - e.g. 89000 Pi">
+<a class="btn btn-pi" href="#escrow-pay">Continue To Escrow Payment</a>
 </div>
 
-<div class="card" id="order-done"><h2>✅ Order Received!</h2><p>Order sent to seller in Iveco Motors system. Seller will reply in your Inbox. Payment: <b>Pi only</b>.</p><a class="btn" href="#inbox">Go To Inbox</a></div>
+<!-- ESCROW PAY -->
+<div class="card" id="escrow-pay">
+<h2>🔒 Step 1 - Pay Pi To Escrow</h2>
+<div class="escrow-box">
+<p><b>Escrow Order: IVC-ESC-2026-001</b><br>Product: Iveco Crossway Bus<br>Amount: <b>89,000 Pi</b><br>Status: <b>⏳ Waiting For Buyer Payment</b></p>
+<p>Send 89,000 Pi to Iveco Escrow Wallet. Escrow will hold it.</p>
+<input placeholder="Your Pi Wallet Username">
+<input placeholder="Amount in Pi">
+<a class="btn btn-pi" href="#escrow-held">I Have Paid Pi To Escrow</a>
+</div>
+</div>
+
+<div class="card" id="escrow-held">
+<h2>✅ Pi Secured In Escrow!</h2>
+<p><b>89,000 Pi is now LOCKED in Escrow.</b><br>Seller has been notified: "Pi Secured - Please Deliver".<br>Seller CANNOT take Pi yet.</p>
+<a class="btn btn-blue" href="#escrow-track">Track Escrow Status</a>
+<a class="btn btn-green" href="#inbox">Go To Inbox</a>
+</div>
+
+<!-- ESCROW TRACKER -->
+<div class="card" id="escrow-track">
+<h2>📦 Escrow Tracker</h2>
+<p><b>Order: IVC-ESC-2026-001 - Iveco Crossway Bus - 89,000 Pi</b></p>
+<p>✅ 1. Buyer Paid To Escrow<br>✅ 2. Escrow Holding Pi<br>⏳ 3. Seller Delivering...<br>⬜ 4. Buyer Confirm Delivery<br>⬜ 5. Escrow Release Pi To Seller</p>
+<a class="btn btn-green" href="#escrow-confirm">I Received It - Release Pi</a>
+<a class="btn btn-red" href="#escrow-dispute">I Did NOT Receive - Dispute</a>
+</div>
+
+<!-- CONFIRM DELIVERY -->
+<div class="card" id="escrow-confirm">
+<h2>✅ Confirm Delivery - Release Pi</h2>
+<p>Only tap this if you REALLY received your bus / lorry / part in good condition.</p>
+<p>By confirming, Escrow will release <b>Pi to Seller</b>. This cannot be undone.</p>
+<a class="btn btn-green" href="#escrow-released">YES, I Received It - Release Pi To Seller</a>
+<a class="btn btn-blue" href="#escrow-track">Back To Tracker</a>
+</div>
+
+<div class="card" id="escrow-released">
+<h2>🎉 Escrow Released!</h2>
+<p><b>89,000 Pi released to Seller.</b><br>Deal complete. Thank you for using Iveco Motors Escrow.</p>
+<a class="btn" href="#home">Back To Home</a>
+</div>
+
+<!-- DISPUTE -->
+<div class="card" id="escrow-dispute">
+<h2>⚠️ Escrow Dispute</h2>
+<p>Pi is <b>SAFE</b> in Escrow. It will NOT go to seller while dispute is open.</p>
+<select><option>Reason for Dispute</option><option>Not Delivered</option><option>Wrong Product</option><option>Damaged Product</option><option>Seller Not Responding</option></select>
+<textarea placeholder="Explain what happened..."></textarea>
+<a class="btn btn-red" href="#dispute-opened">Open Dispute - Hold Pi In Escrow</a>
+</div>
+
+<div class="card" id="dispute-opened">
+<h2>🔒 Dispute Opened - Pi Held</h2>
+<p>Your Pi is held safely in Escrow. Iveco Support will review and decide: Refund to Buyer OR Release to Seller.</p>
+<a class="btn" href="#inbox">Go To Inbox</a>
+</div>
 
 <div class="card" id="sell">
-<h2>💰 Sell In-App - Get Paid In Pi</h2>
-<p>List your Iveco. Buyers pay you in Pi. Buyers message you here.</p>
+<h2>💰 Sell In-App - Get Paid In Pi Via Escrow</h2>
+<p>List your Iveco. Buyer pays Escrow. You deliver. Buyer confirms. Escrow pays you Pi.</p>
 <input placeholder="Your Full Name">
 <input placeholder="Your Country">
 <select><option>What are you selling?</option><option>Bus</option><option>Lorry</option><option>Part</option></select>
 <input placeholder="Vehicle / Part Name">
 <input placeholder="Price in Pi - e.g. 38500 Pi">
 <textarea placeholder="Describe your bus / lorry / part..."></textarea>
-<a class="btn" href="#sell-done">List My Iveco - Pi Only</a>
+<a class="btn" href="#sell-done">List My Iveco - Pi Escrow</a>
 </div>
 
-<div class="card" id="sell-done"><h2>✅ Listed!</h2><p>Your Iveco is now listed on Iveco Motors Global. Price in Pi. Buyers will message you in Inbox.</p><a class="btn" href="#inbox">Go To Inbox</a></div>
+<div class="card" id="sell-done"><h2>✅ Listed!</h2><p>Your Iveco is listed. When buyer pays, Pi goes to Escrow first - you are protected.</p><a class="btn" href="#inbox">Go To Inbox</a></div>
 
 <div class="card" id="message">
 <h2>💬 Message Seller - In-App</h2>
 <input placeholder="Your Name">
-<textarea placeholder="Type message to seller..."></textarea>
+<textarea placeholder="Type message to seller... e.g. Is Escrow available for this bus?"></textarea>
 <a class="btn btn-green" href="#inbox">Send Message In-App</a>
 </div>
 
 <div class="card" id="inbox">
-<h2>📩 Inbox - Buyer & Seller Chat</h2>
-<p><b>Seller:</b> Hello, yes the Iveco Daily is available. Price is 38,500 Pi.</p>
-<p><b>You:</b> I will pay with Pi. What is your Pi wallet?</p>
+<h2>📩 Inbox - Buyer & Seller Chat + Escrow</h2>
+<p><b>Escrow System:</b> 89,000 Pi LOCKED for Iveco Crossway Bus</p>
+<p><b>Seller:</b> I have shipped your bus. Tracking: IVC-ESC-2026-001</p>
+<p><b>You:</b> Thank you. I will confirm when it arrives.</p>
 <textarea placeholder="Reply here..."></textarea>
 <a class="btn btn-green" href="#inbox">Send Reply</a>
+<a class="btn btn-pi" href="#escrow-track">Check Escrow Status</a>
 <a class="btn btn-blue" href="#home">Back To Home</a>
 </div>
 
-<div class="card" style="text-align:center"><p><b>IVECO MOTORS - Global - Pay With Pi Only</b><br>Buses | Lorries | Parts<br>No USD | No WhatsApp</p><a class="btn" href="#home">Back To Top</a></div>
+<div class="card" style="text-align:center"><p><b>IVECO MOTORS - Global - Pay With Pi Only - Escrow Protected</b><br>Buses | Lorries | Parts<br>No USD | No WhatsApp</p><a class="btn" href="#home">Back To Top</a></div>
 
 </body>
 </html>
